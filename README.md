@@ -1,4 +1,4 @@
-# 🎵 App de Coros (Cantos)
+# 🎵 App de Coros (Cantarte)
 
 Native Android liturgical songbook and live rehearsal assistant built for vocal choirs and musicians. Available on the **Google Play Store**, combining lyrics and chord management with real-time digital signal processing (DSP) audio tools.
 
