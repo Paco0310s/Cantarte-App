@@ -36,7 +36,7 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
         NotificationCompat.Builder notificationBuilder =
                 new NotificationCompat.Builder(this, channelId)
                         .setSmallIcon(R.drawable.ic_notification)
-                        .setColor(ContextCompat.getColor(this, R.color.color_dialog_button))
+                        .setColor(ContextCompat.getColor(this, R.color.notification_color))
                         .setPriority(NotificationCompat.PRIORITY_HIGH)
                         .setContentTitle(title)
                         .setContentText(messageBody)
@@ -52,7 +52,7 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             NotificationChannel channel = new NotificationChannel(channelId,
-                    "Notificaciones del Coro",
+                    "Notificaciones de Cantarte",
                     NotificationManager.IMPORTANCE_HIGH);
             notificationManager.createNotificationChannel(channel);
         }

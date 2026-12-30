@@ -35,4 +35,5 @@
     <color name="directive_highlight_color">#E64A19</color>
     <color name="color_link">#1976D2</color>
     <color name="color_dialog_button">#7B1FA2</color>
+    <color name="notification_color">#2B2B2B</color>
 </resources>

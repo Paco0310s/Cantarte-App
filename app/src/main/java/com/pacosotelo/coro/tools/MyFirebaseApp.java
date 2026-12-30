@@ -25,7 +25,7 @@ public class MyFirebaseApp extends Application {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             NotificationChannel channel = new NotificationChannel(
                     "canal_coro_alta",
-                    "Notificaciones del Coro",
+                    "Notificaciones de Cantarte",
                     NotificationManager.IMPORTANCE_HIGH
             );
             NotificationManager manager = getSystemService(NotificationManager.class);

@@ -98,7 +98,7 @@ public class MiembrosGrupoActivity extends AppCompatActivity {
             bCompartirCodigo.setOnClickListener(v -> {
                 Intent sendIntent = new Intent(Intent.ACTION_SEND);
                 sendIntent.setType("text/plain");
-                sendIntent.putExtra(Intent.EXTRA_TEXT, "¡Únete a nuestro coro " + grupo.getNombre() + " en la app Cantos! Código de grupo: " + grupo.getCodigo());
+                sendIntent.putExtra(Intent.EXTRA_TEXT, "¡Únete a nuestro coro " + grupo.getNombre() + " en la app Cantarte! Código de grupo: " + grupo.getCodigo());
                 startActivity(Intent.createChooser(sendIntent, "Invitar al grupo vía..."));
             });
         }

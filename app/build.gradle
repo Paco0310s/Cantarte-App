@@ -12,8 +12,8 @@ android {
         applicationId "com.pacosotelo.coro"
         minSdk 24
         targetSdk 36
-        versionCode 26
-        versionName "7.0.0 Resonancia"
+        versionCode 27
+        versionName "7.0.1 Resonancia"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }

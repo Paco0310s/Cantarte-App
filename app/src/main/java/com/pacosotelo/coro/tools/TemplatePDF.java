@@ -333,7 +333,7 @@ public class TemplatePDF {
                     });
                     return;
                 }
-                templatePDF.addMetaData(nombre, "Canto", "Coro");
+                templatePDF.addMetaData(nombre, "Canto", "Cantarte");
                 templatePDF.addTitles(nombre, autor, tono);
                 templatePDF.addParagraph(texto);
                 templatePDF.closeDocument();
